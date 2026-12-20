@@ -2,20 +2,21 @@
 
 ## Supported Versions
 
-Use this section to tell people about which versions of your project are
-currently being supported with security updates.
-
-| Version | Supported          |
-| ------- | ------------------ |
-| 5.1.x   | :white_check_mark: |
-| 5.0.x   | :x:                |
-| 4.0.x   | :white_check_mark: |
-| < 4.0   | :x:                |
+Security updates are applied to the latest commit on the `main` branch. Earlier research snapshots and unpinned commits are not maintained separately.
 
 ## Reporting a Vulnerability
 
-Use this section to tell people how to report a vulnerability.
+Please do **not** open a public GitHub issue for security vulnerabilities.
 
-Tell them where to go, how often they can expect to get an update on a
-reported vulnerability, what to expect if the vulnerability is accepted or
-declined, etc.
+Instead, report potential issues privately through this repository's **Security → Advisories → Report a vulnerability** form on GitHub. Include:
+
+- A concise description of the issue and affected component or file
+- Steps to reproduce or a proof-of-concept
+- Expected vs. actual behavior and potential impact
+
+We aim to acknowledge reports promptly and coordinate disclosure once a fix or mitigation is ready.
+
+## Scope Notes
+
+- Research prototypes, simulated checks, and local formal models do **not** substitute for independent third-party cryptographic or smart-contract audits.
+- Do not submit live secrets, private keys, or real user funds in proof-of-concept reports.
